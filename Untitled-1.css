@@ -1,0 +1,385 @@
+.digit5 {
+    width: 100px;
+    height: 150px;
+    position: relative;
+    margin: 50px;
+}
+
+/* Top line */
+.top {
+    width: 100%;
+    border-top: 10px solid red;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Middle line */
+.middle {
+    width: 100%;
+    border-top: 10px solid red;
+    position: absolute;
+    top: 65px;
+    left: 0;
+}
+
+/* Bottom line */
+.bottom {
+    width: 100%;
+    border-top: 10px solid red;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.top {
+    width: 100%;
+    border-top: 10px solid red;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+/* Right vertical line — bottom half only (for 5) */
+.right-bottom {
+    height: 80px;
+    border-right: 10px solid red;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.left {
+    height: 75px;
+    border-left: 10px solid red;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    right: 0px;
+}
+
+.digit6 {
+  width: 100px;
+  height: 150px;
+  position: relative;
+  margin: 50px;
+}
+
+/* Top line */
+.top6 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Middle line */
+.middle6 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 65px;
+  left: 0;
+}
+
+/* Bottom line */
+.bottom6 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* Right vertical line — bottom half */
+.right-bottom6 {
+  height: 80px;
+  border-right: 10px solid red;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+/* Left vertical line — full height */
+.left6 {
+  height: 150px;
+  border-left: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.digit7 {
+  width: 100px;
+  height: 150px;
+  position: relative;
+  margin: 50px;
+}
+
+/* Top line */
+.top7 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Slant (diagonal) line */
+.slant7 {
+  width: 10px;
+  height: 150px;
+  background-color: red;
+  position: absolute;
+  top: 0;
+  right: 0;;
+  transform-origin: top right;
+}
+
+.digit8 {
+  width: 100px;
+  height: 150px;
+  position: relative;
+  margin: 50px;
+}
+
+/* Top line */
+.top8 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Middle line */
+.middle8 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 65px;
+  left: 0;
+}
+
+/* Bottom line */
+.bottom8 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* Left top vertical */
+.left-top8 {
+  height: 100px;
+  border-left: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Left bottom vertical */
+.left-bottom8 {
+  height: 100px;
+  border-left: 10px solid red;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* Right top vertical */
+.right-top8 {
+  height: 100px;
+  border-right: 10px solid red;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+/* Right bottom vertical */
+.right-bottom8 {
+  height: 100px;
+  border-right: 10px solid red;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+.digit9 {
+  width: 100px;
+  height: 150px;
+  position: relative;
+  margin: 50px;
+}
+
+/* Top horizontal line */
+.top9 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Middle horizontal line */
+.middle9 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 65px;
+  left: 0;
+}
+
+/* Bottom horizontal line */
+.bottom9 {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* Right vertical line (full height) */
+.right9 {
+  height: 150px;
+  border-right: 10px solid red;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+/* Left vertical line (top half only) */
+.left-top9 {
+  height: 75px;
+  border-left: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+ /* Container for both digits */
+.display {
+  display: flex;
+  gap: 30px;             /* 1 aur 0 ke beech ka space */
+  margin: 50px;
+}
+
+.digit {
+  width: 100px;
+  height: 150px;
+  position: relative;
+}
+
+/* Horizontal lines */
+.top {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.bottom {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+/* Vertical lines */
+.left {
+  height: 150px;
+  border-left: 10px solid red;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.right {
+  height: 150px;
+  border-right: 10px solid red;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+/* 1 ke liye sirf right vertical line */
+.only-right {
+  height: 150px;
+  border-right: 10px solid red;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+/* 0 ke liye dono vertical lines */
+
+/* Container for digits */
+.display {
+  display: flex;
+  gap: 30px;
+  margin: 50px;
+}
+
+.digit {
+  width: 100px;
+  height: 150px;
+  position: relative;
+}
+
+/* Common horizontal segments */
+.top, .middle, .bottom {
+  width: 100%;
+  border-top: 10px solid red;
+  position: absolute;
+  left: 0;
+}
+
+.top { top: 0; }
+.middle { top: 65px; }
+.bottom { bottom: 0; }
+
+/* Vertical segments */
+.left, .right, .right-top, .left-bottom {
+  position: absolute;
+}
+
+.left {
+  height: 150px;
+  border-left: 10px solid red;
+  top: 0;
+  left: 0;
+}
+
+.right {
+  height: 150px;
+  border-right: 10px solid red;
+  top: 0;
+  right: 0;
+}
+
+/* For number 2 */
+.right-top {
+  height: 75px;
+  border-right: 10px solid red;
+  top: 0;
+  right: 0;
+}
+
+.left-bottom {
+  height: 75px;
+  border-left: 10px solid red;
+  bottom: 0;
+  left: 0;
+}
+
+/* For number 1 */
+.only-right {
+  height: 150px;
+  border-right: 10px solid red;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
